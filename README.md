@@ -24,7 +24,7 @@ To empower local creators and connect Northeast India's creative talent with big
 
 ## Contact Us
 
-- WhatsApp: +91 7429505031
+
 - Instagram: CreatorX Northeast
 - Location: Assam, Northeast India
 
